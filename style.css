@@ -1,0 +1,51 @@
+body{
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:#F5EFE8;
+  margin:0; color:#3A2A20;
+}
+.container{
+  max-width:900px; margin:40px auto; background:#fff;
+  padding:35px; border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.12);
+  text-align:center;
+}
+h1{ color:#E86A4A; font-size:36px; margin-bottom:5px; }
+h2,h3{ color:#5A3A2E; }
+p{ color:#7A6A5E; }
+a{
+  display:inline-block; background:#E86A4A; color:#fff !important;
+  padding:13px 24px; margin:8px; border-radius:12px;
+  text-decoration:none; font-weight:bold;
+}
+a:hover{ background:#C94F32; }
+form{ text-align:left; max-width:450px; margin:20px auto; }
+label{ font-weight:bold; display:block; margin-top:12px; }
+input,select{
+  width:100%; padding:12px; margin-top:5px;
+  border:1px solid #E0D5C8; border-radius:10px; box-sizing:border-box;
+}
+button{
+  width:100%; background:#E86A4A; color:#fff; border:none;
+  padding:14px; margin-top:18px; border-radius:12px;
+  font-size:16px; font-weight:bold; cursor:pointer;
+}
+button:hover{ background:#C94F32; }
+table{ width:100%; border-collapse:collapse; margin-top:20px; }
+th{ background:#5A3A2E; color:#fff; padding:12px; }
+td{ padding:10px; border-bottom:1px solid #eee; }
+
+.layout{display:flex;min-height:100vh}
+.sidebar{width:230px;background:#5A3A2E;color:#fff;padding:25px}
+.sidebar a{display:block;color:#fff;text-decoration:none;padding:11px;margin:6px 0;border-radius:10px}
+.sidebar a:hover{background:#E86A4A}
+.main{flex:1;background:#F5EFE8;padding:25px}
+.banner img{width:100%;height:180px;object-fit:cover;border-radius:15px}
+.banner h1{color:#5A3A2E;margin-top:-40px;position:relative;background:#fff;display:inline-block;padding:8px 18px;border-radius:10px}
+.cards{display:flex;gap:15px;margin-top:20px}
+.card{flex:1;background:#fff;padding:15px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.08)}
+.card img{width:100%;height:90px;object-fit:cover;border-radius:10px}
+.table-box{background:#fff;padding:20px;border-radius:15px;margin-top:20px}
+.avatar{width:35px;height:35px;border-radius:50%;vertical-align:middle;margin-right:8px}
+table{width:100%;border-collapse:collapse}
+th{color:#5A3A2E;text-align:left;padding:10px}
+td{padding:10px;border-top:1px solid #eee}
